@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://maksgre.github.io/Great-Bear-Inventory/sitemap.xml
