@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light dark;
+  --paper: #fafbf9;
+  --ink: #182b2b;
+  --copy: #34494a;
+  --muted: #516765;
+  --line: #d3dfdc;
+  --accent: #00695f;
+  --wash: #e1f2ec;
+  font: 100%/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  scroll-padding-top: 1.5rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #101918;
+    --ink: #f1f7f5;
+    --copy: #d2dfdc;
+    --muted: #adc2bd;
+    --line: #354b48;
+    --accent: #7ee0ca;
+    --wash: #183f38;
+  }
+}
+* { box-sizing: border-box }
+body { max-width: 68rem; margin: auto; padding: 0 clamp(1rem, 5vw, 4rem); overflow-wrap: anywhere }
+a { color: var(--accent); text-underline-offset: .2em }
+a:hover { text-decoration-thickness: 2px }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px }
+header, footer, .brand, .langs { display: flex; align-items: center; flex-wrap: wrap }
+header, footer { justify-content: space-between; gap: .75rem; padding: 1.4rem 0 }
+header { border-bottom: 1px solid var(--line) }
+.brand { gap: .55rem; font-size: 1.25rem; font-weight: 700; letter-spacing: -.035em }
+.langs { gap: .1rem; font-size: .9375rem; font-weight: 600 }
+.langs a { padding: .65em .8em; border-radius: .7rem; text-decoration: none }
+.langs a[aria-current] { background: var(--wash); color: var(--accent) }
+nav a:hover { text-decoration: underline }
+.intro { padding: clamp(2.25rem, 6vw, 4rem) 0 clamp(1.8rem, 4vw, 3rem); border-bottom: 1px solid var(--line) }
+.date { font-size: .9375rem; font-weight: 600; color: var(--accent) }
+.date span { margin: 0 .35em }
+h1, h2 { line-height: 1.14; margin: 0; text-wrap: balance }
+h1 { font-size: clamp(1.625rem, 5vw, 3.3rem); letter-spacing: -.045em; margin: .36em 0 }
+.intro p { max-width: 46rem; margin: 0; font-size: clamp(1.06rem, 2vw, 1.25rem); color: var(--copy); line-height: 1.55 }
+.layout { display: grid; grid-template-columns: 12rem minmax(0,1fr); gap: clamp(2rem, 6vw, 5rem); margin: 2.5rem 0 3rem }
+.toc { position: sticky; top: 2rem; align-self: start; font-size: .9375rem }
+.toc div { font-weight: 650; color: var(--muted); margin: 0 0 .6rem }
+.toc ol { padding: 0; margin: 0; list-style: decimal-leading-zero inside }
+.toc li::marker { color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums }
+.toc a { display: inline-block; padding: .5rem .3rem; text-decoration: none }
+section + section { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--line) }
+h2 { font-size: clamp(1.4rem, 3vw, 1.8rem); letter-spacing: -.024em }
+h2 span { font-size: .9rem; color: var(--accent); margin-right: .75rem; font-variant-numeric: tabular-nums; vertical-align: .18em }
+article p { color: var(--copy); font-size: 1.0625rem; margin: 1rem 0 0 }
+strong { color: var(--ink) }
+address { border-radius: 1rem; background: var(--wash); font-style: normal; padding: 1.2rem 1.45rem; margin-top: 1.25rem }
+address a { font-size: 1.1rem; font-weight: 600 }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem }
+footer p { max-width: 42rem; margin: 0 }
+@media (max-width: 48rem), (max-height: 26rem) {
+  .layout { display: block; margin: 1.35rem 0 2.5rem }
+  .toc { position: static; padding-bottom: 1.25rem; margin-bottom: 2rem; border-bottom: 1px solid var(--line) }
+  .toc ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr)); gap: 0 1rem }
+  .toc a { padding-block: .65rem }
+}
+@media (max-width: 25rem) {
+  .brand { font-size: 1.05rem; gap: .32rem }
+  .brand svg { width: 1.8rem; height: 1.8rem }
+  .langs a { padding-inline: .5rem }
+  .langs { font-size: .875rem }
+}
+@media print {
+  :root { color-scheme: light; --paper: white; --ink: black; --copy: black; --accent: black; --wash: white; --line: #ccc; font-size: 10pt }
+  .langs, .toc, footer > a { display: none }
+  .layout { display: block }
+  h2 { break-after: avoid }
+  p, address { break-inside: avoid }
+}

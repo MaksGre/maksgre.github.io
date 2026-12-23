@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Privacy Policy · SensorMon</title>
+<meta name="description" content="SensorMon displays readings from your Narodmon account. This policy explains what stays on your iPhone, what information services receive and how to delete your data.">
+<link rel="canonical" href="https://maksgre.github.io/sensormon/privacy/en/">
+<link rel="alternate" hreflang="ru" href="https://maksgre.github.io/sensormon/privacy/">
+<link rel="alternate" hreflang="en" href="https://maksgre.github.io/sensormon/privacy/en/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+<header>
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 36 36" width="36" height="36" fill="none"><rect width="36" height="36" rx="11" fill="#00695f"/><path d="M5 19h6l4-10 6 18 4-11 2 3h4" stroke="white" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>SensorMon</div>
+<nav class="langs" aria-label="Language"><a href="../" lang="ru" hreflang="ru">Русский</a><a href="./" lang="en" hreflang="en" aria-current="page">English</a></nav>
+</header>
+<main>
+<div class="intro">
+<div class="date">iOS 2.0 <span aria-hidden="true">·</span> <time datetime="2026-12-23">December 23, 2026</time></div>
+<h1>Privacy Policy</h1>
+<p>SensorMon displays readings from your Narodmon account. This policy explains what stays on your iPhone, what information services receive and how to delete your data.</p>
+</div>
+<div class="layout">
+<nav class="toc" aria-label="Contents">
+<div>On this page</div>
+<ol><li><a href="#account">Sign-in</a></li><li><a href="#sensors">Sensors and widget</a></li><li><a href="#messages">Support and push</a></li><li><a href="#services">Analytics and PRO</a></li><li><a href="#retention">Retention and deletion</a></li><li><a href="#contact">Your choices</a></li></ol>
+</nav>
+<article>
+<section id="account"><h2><span aria-hidden="true">01</span>Sign-in and your account</h2>
+<p>Maksim Grebenozhko develops SensorMon. Narodmon manages your account, devices and reading history.</p>
+<p>When you sign in, SensorMon sends your username and a hash of your password to Narodmon over HTTPS. Your iPhone calculates the hash. After a successful sign-in, the app saves your password in the iOS Keychain and your username in settings shared with the widget.</p>
+<p>The app sends Narodmon a random identifier so the service can recognize your installation and return the right data. During initialization, the app also sends the app and iOS versions, device model, screen width, language and time zone offset. Narodmon can see your IP address when you connect.</p>
+</section>
+<section id="sensors"><h2><span aria-hidden="true">02</span>Sensors, commands and widget</h2>
+<p>To display your devices and charts, SensorMon requests data from Narodmon using sensor IDs. Responses may include owner and device IDs, names, device addresses and coordinates, readings and timestamps. SensorMon does not request access to your iPhone’s location.</p>
+<p>When you send a command, Narodmon receives the target device ID and the command text, including any value you enter. The app stores templates and command history, including delivery status, on your iPhone.</p>
+<p>The app and widget share a local iOS storage area for selected sensors and recent readings. The widget can request updates from Narodmon in the background. Names and readings are visible on the screen where you place the widget. You can remove it at any time.</p>
+</section>
+<section id="messages"><h2><span aria-hidden="true">03</span>Support and notifications</h2>
+<p>Narodmon forwards your support request to the recipient you choose, either the developer or the Narodmon team. The request includes the subject, message, recipient ID and any name or email address you provide. Review the prefilled fields before sending. You can choose to add the app version, iOS version and device model to the message. Please do not send passwords.</p>
+<p>Google’s Firebase Cloud Messaging and Apple Push Notification service (APNs) process identifiers, delivery tokens and notification content to deliver notifications. When Firebase issues a token, SensorMon sends it to Narodmon. The app may report the notification ID, timestamp and status to Narodmon.</p>
+<p>To turn off visible notifications, open Notifications in iOS Settings and select SensorMon. This does not delete tokens already sent.</p>
+</section>
+<section id="services"><h2><span aria-hidden="true">04</span>Analytics, crashes and purchases</h2>
+<p><strong>Google Analytics for Firebase.</strong> Analytics starts when the app launches and helps the developer understand which features work and where errors occur. Google receives installation identifiers, device details and usage events. It may infer an approximate location from your IP address. For example, SensorMon reports whether your devices loaded, device and sensor counts, and when a PRO restore starts and how it ends.</p>
+<p><strong>Firebase Crashlytics.</strong> To help diagnose crashes, Google processes crash reports, stack traces, installation identifiers, app and OS versions and device information. The developer can see reports in Firebase.</p>
+<p>The app contains no ads and has no separate analytics switch. SensorMon does not use Apple’s advertising identifier (IDFA) or track you across other companies’ apps and websites for advertising.</p>
+<p><strong>SensorMon PRO.</strong> To verify and restore previous purchases, the app receives transaction and entitlement information from Apple through StoreKit. The developer does not receive your payment details. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
+</section>
+<section id="retention"><h2><span aria-hidden="true">05</span>Retention and deletion</h2>
+<p><strong>On your iPhone.</strong> The cache updates as readings load. To clear local account data, sign out in SensorMon settings before deleting the app. A successful sign-out removes saved credentials, local readings and history, command templates and logs, widget data and saved support contact details. The installation identifier may remain until the app and its shared storage are removed.</p>
+<p><strong>At Narodmon.</strong> Signing out leaves your account, history and support requests on the server. Narodmon sets its own retention periods. You can manage your data on the Narodmon website. Contact <a href="https://narodmon.ru/dialog">Narodmon support</a> to request deletion of server data. See the <a href="https://narodmon.ru/rules">Narodmon user agreement</a>.</p>
+<p><strong>At Google.</strong> Crashlytics starts deleting crash data and associated identifiers after 90 days. Retention of user and event data depends on the <a href="https://support.google.com/analytics/answer/7667196">Analytics retention settings</a>. For messaging, Firebase retains an installation ID until it receives a request to delete that ID. See <a href="https://firebase.google.com/support/privacy">Firebase data processing and retention</a>.</p>
+<p><strong>With the developer.</strong> The developer keeps support correspondence for as long as needed to respond and resolve the issue or as required by law.</p>
+</section>
+<section id="contact"><h2><span aria-hidden="true">06</span>Contact the developer</h2>
+<p>Email the address below to ask what data the developer holds, request a copy, correction or deletion, or withdraw consent to processing. Describe the records involved. The developer may ask for details such as the date of a support request to locate them. To stop further analytics transmissions from this device, stop using the app and delete it.</p>
+</section>
+<address>Maksim Grebenozhko · SensorMon<br><a href="mailto:maksgr.soft@yandex.ru">maksgr.soft@yandex.ru</a></address>
+</article>
+</div>
+</main>
+<footer><p>GitHub Pages hosts this page. GitHub logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
